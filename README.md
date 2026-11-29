@@ -4,7 +4,7 @@ I build data-driven and AI-powered applications, and I'm currently looking for r
 
 - 🔍 SQL + statistics for real analysis: fraud detection, A/B testing, funnel analysis
 - 🤖 Applied ML and AI: explainable fraud models, anomaly-detection agents, and LLM-powered apps with Google Gemini
-- 🧱 Comfortable across the stack: Python for data/AI work, SQL, TypeScript/React for interfaces, Excel/Power BI/Tableau for BI
+- 🧱 Python and SQL for data and ML work, Excel for formula-driven dashboards, Streamlit for interactive apps
 - 📫 Reach me at: [dhandashreya@gmail.com or www.linkedin.com/in/shreya-dhanda]
 
 ---
@@ -37,4 +37,8 @@ A privacy-preserving career-guidance chatbot for girls aged 12–19, built for t
 
 ## 🛠️ Tech I've worked with
 
-`Python` · `SQL` · `TypeScript` · `React` · `scikit-learn` · `statsmodels` · `SHAP` · `Excel` · `Power BI` · `Tableau` · `Google Gemini API` · `Pandas` · `Streamlit`
+**Languages:** `Python` · `SQL`  
+**Data & statistics:** `Pandas` · `NumPy` · `SciPy` · `statsmodels`  
+**Machine learning:** `scikit-learn` · `SHAP`  
+**Visualization & BI:** `Matplotlib` · `Seaborn` · `Excel` · `openpyxl`  
+**AI & apps:** `Google Gemini API` · `Streamlit` · `Aleo (Leo)`
